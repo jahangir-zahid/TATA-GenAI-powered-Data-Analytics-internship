@@ -5,7 +5,6 @@
 This project was completed as part of the Tata Data Analytics virtual internship. The objective was to analyze customer financial data, identify delinquency risk factors, develop a predictive modeling approach, and provide business recommendations for the collections team.
 
 
-
 ## Project Objectives
 
 * Perform Exploratory Data Analysis (EDA)
